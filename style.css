@@ -1,0 +1,57 @@
+:root{
+    --bg: #ffffff;
+    --bg-soft: #f6f7f9;
+    --text: #0f172a; /* slate-900 */
+    --text-soft:#334155; /* slate-700 */
+    --muted:#64748b; /* slate-500 */
+    --primary:#2563eb; /* blue-600 */
+    --border:#e2e8f0; /* slate-200 */
+    --ring: rgba(37, 99, 235, .3);
+    --card:#ffffff;
+    --link:#1d4ed8;
+    --toc-bg:#f8fafc;
+    --shadow: 0 1px 2px rgba(0,0,0,.06), 0 10px 20px rgba(0,0,0,.04);
+    --radius: 16px;
+    --radius-sm: 12px;
+    --radius-xs: 10px;
+    --container: 1200px;
+    }
+    @media (prefers-color-scheme: dark){
+    :root{
+    --bg:#0b1020;
+    --bg-soft:#0f162b;
+    --text:#e6ecff;
+    --text-soft:#c7d2fe;
+    --muted:#9aa7d6;
+    --primary:#60a5fa;
+    --border:#1f2a44;
+    --card:#0f162b;
+    --link:#93c5fd;
+    --toc-bg:#0b1226;
+    --shadow: 0 1px 2px rgba(0,0,0,.4), 0 10px 20px rgba(0,0,0,.25);
+    }
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+    margin:0;
+    background:var(--bg);
+    color:var(--text);
+    font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+    -moz-osx-font-smoothing:grayscale;
+    }
+    a{color:var(--link); text-decoration:none}
+    a:hover{text-decoration:underline}
+    img{max-width:100%; height:auto}
+    .container{max-width:var(--container); margin-inline:auto; padding:24px}
+    
+    
+    /* Acessibilidade */
+    .skip-link{ position:absolute; left:-9999px; top:auto; width:1px; height:1px; overflow:hidden; }
+    .skip-link:focus{ left:16px; top:16px; width:auto; height:auto; padding:8px 12px; background:var(--card); border:1px solid var(--border); border-radius:8px; box-shadow:var(--shadow);}
+    
+    
+    /* Header */
+    .content figure{margin:16px 0}

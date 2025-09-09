@@ -1,0 +1,139 @@
+# 1) HTML (index.html)
+
+```html
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Wikipedia — Artigo (Layout Moderno)</title>
+  <meta name="description" content="Réplica moderna do layout da Wikipedia para estudo de HTML e CSS." />
+
+  <!-- Fontes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet" />
+
+  <!-- CSS externo -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Ir para o conteúdo principal</a>
+
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a class="brand" href="#" aria-label="Página inicial">
+        <div class="logo" aria-hidden="true">W</div>
+        <span>Wikipedia</span>
+      </a>
+
+      <form class="search" role="search" aria-label="Pesquisar na Wikipedia">
+        <input type="search" name="q" placeholder="Pesquisar artigos" aria-label="Pesquisar" />
+        <button class="btn" type="submit">Pesquisar</button>
+      </form>
+
+      <div class="header-actions" role="group" aria-label="Ações do usuário">
+        <a class="btn" href="#">Criar conta</a>
+        <a class="btn" href="#">Entrar</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="container layout" id="conteudo">
+    <!-- Sidebar esquerda -->
+    <aside class="left card sidebar" aria-label="Navegação da Wikipedia">
+      <h3>Navegação</h3>
+      <nav>
+        <a href="#intro">Introdução</a>
+        <a href="#historia">História</a>
+        <a href="#caracteristicas">Características</a>
+        <a href="#ver-tambem">Ver também</a>
+        <a href="#referencias">Referências</a>
+      </nav>
+    </aside>
+
+    <!-- Conteúdo principal -->
+    <main>
+      <article class="article" itemscope itemtype="https://schema.org/Article">
+        <header class="article-header">
+          <h1 class="article-title" itemprop="headline">Wikipedia (exemplo de artigo)</h1>
+          <p class="article-meta">De Wikipedia, a enciclopédia livre • Última edição em 9 de setembro de 2025</p>
+        </header>
+
+        <div class="article-body">
+          <section class="content" itemprop="articleBody">
+            <div class="toc" role="navigation" aria-label="Tabela de conteúdos">
+              <h4>Conteúdo</h4>
+              <ol>
+                <li><a href="#intro">Introdução</a></li>
+                <li><a href="#historia">História</a></li>
+                <li><a href="#caracteristicas">Características</a></li>
+                <li><a href="#ver-tambem">Ver também</a></li>
+                <li><a href="#referencias">Referências</a></li>
+              </ol>
+            </div>
+
+            <h2 id="intro">Introdução</h2>
+            <p>A Wikipedia é um projeto de enciclopédia livre, multilíngue e colaborativa. Este layout demonstra uma versão moderna e acessível de um artigo típico.</p>
+            <blockquote>
+              Este projeto é apenas para fins educacionais e não está associado à Wikimedia Foundation.
+            </blockquote>
+
+            <h2 id="historia">História</h2>
+            <p>Fundada em 2001, a Wikipedia cresceu para milhões de artigos em centenas de idiomas, mantidos por voluntários ao redor do mundo.</p>
+
+            <h2 id="caracteristicas">Características</h2>
+            <p>Entre suas características estão edição aberta, histórico de mudanças, referências e verificabilidade. Abaixo, um exemplo de código:</p>
+            <pre><code>&lt;figure&gt;
+  &lt;img src="https://upload.wikimedia.org/wikipedia/commons/6/63/Wikipedia-logo.png" alt="Logo da Wikipedia" /&gt;
+  &lt;figcaption&gt;Exemplo de figura com legenda.&lt;/figcaption&gt;
+&lt;/figure&gt;</code></pre>
+
+            <h3>Tipografia & acessibilidade</h3>
+            <p>O layout usa fontes legíveis, contraste adequado, foco visível e navegação por teclado via link de pulo para o conteúdo.</p>
+
+            <h2 id="ver-tambem">Ver também</h2>
+            <ul>
+              <li><a href="https://www.wikipedia.org/" target="_blank" rel="noopener noreferrer">Portal da Wikipedia</a></li>
+              <li><a href="https://foundation.wikimedia.org/" target="_blank" rel="noopener noreferrer">Wikimedia Foundation</a></li>
+            </ul>
+
+            <h2 id="referencias">Referências</h2>
+            <ol>
+              <li>"Wikipedia" — Artigo original e recursos oficiais.</li>
+            </ol>
+          </section>
+
+          <!-- Coluna direita do artigo (info box, mídia etc.) -->
+          <aside class="right card" aria-label="Informações do artigo">
+            <figure>
+              <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Wikipedia-logo.png/240px-Wikipedia-logo.png" alt="Globo quebra-cabeça da Wikipedia" />
+              <figcaption>Logotipo da Wikipedia</figcaption>
+            </figure>
+            <hr />
+            <p><strong>Idioma:</strong> Multilíngue</p>
+            <p><strong>Início:</strong> 2001</p>
+            <p><strong>Tipo:</strong> Enciclopédia online</p>
+            <a class="btn" href="#">Editar esta seção</a>
+          </aside>
+        </div>
+      </article>
+    </main>
+
+    <!-- Sidebar direita (fora do article) opcional em telas largas -->
+    <aside class="right card sidebar" aria-label="Ferramentas">
+      <h3>Ferramentas</h3>
+      <nav>
+        <a href="#">Páginas afluentes</a>
+        <a href="#">Alterações relacionadas</a>
+        <a href="#">Citar esta página</a>
+        <a href="#">Versão para impressão</a>
+      </nav>
+    </aside>
+  </div>
+
+  <footer class="container" role="contentinfo">
+    <p>Conteúdo disponível sob a licença CC BY-SA. Este é um layout de estudo.</p>
+  </footer>
+</body>
+</html>
